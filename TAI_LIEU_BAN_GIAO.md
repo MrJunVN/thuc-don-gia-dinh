@@ -8,7 +8,7 @@ Cách dùng: tải file này (và các file code nếu cần sửa) lên ChatGPT
 ## 1. Bối cảnh gia đình và yêu cầu
 
 - Gia đình Việt ở Melbourne (Úc): 2 người lớn 36 tuổi (nam, nữ) và 1 bé 5 tuổi sắp vào tiểu học.
-- Đi chợ ở **Woolworths** gần nhà. Ngân sách khoảng **$150/tuần**, hơn kém một chút được.
+- Đi chợ ở **Woolworths** gần nhà. Ngân sách tối đa **$200/tuần**.
 - Ăn kiểu Việt: thường với cơm (70% gạo trắng + 30% gạo lứt) hoặc miến, nhiều rau, nấm, chất xơ.
 - **Không dùng yến mạch** (không thích, không phải kiêng gluten). Bánh mì, miến, xì dầu dùng bình thường.
 - Hộp cơm trưa của bé: trường **nut-free** (không đậu phộng hay các loại hạt), có túi đá. Bé dễ ăn cơm nắm, trứng cuộn hơn cuốn xà lách.

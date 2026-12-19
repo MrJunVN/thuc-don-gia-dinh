@@ -2,7 +2,7 @@
 
 > Làm tiếp với ChatGPT: đọc **[TAI_LIEU_BAN_GIAO.md](TAI_LIEU_BAN_GIAO.md)**.
 
-Web app nhỏ để lên thực đơn tuần cho gia đình 2 người lớn và 1 bé 5 tuổi, ngân sách khoảng $150/tuần, đi chợ ở Woolworths.
+Web app nhỏ để lên thực đơn tuần cho gia đình 2 người lớn và 1 bé 5 tuổi, ngân sách tối đa $200/tuần, đi chợ ở Woolworths.
 
 ## Tính năng
 - **Thực đơn**: sáng, trưa mang đi (người lớn và bé, có bữa phụ recess) và tối cho từng ngày. App tự mở đúng ngày hôm nay.
