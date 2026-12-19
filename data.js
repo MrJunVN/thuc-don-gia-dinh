@@ -1,8 +1,8 @@
 // Dữ liệu thực đơn — sửa file này để đổi món, giá, danh sách mua.
-// Gia đình: 2 người lớn (36t) + 1 bé 5 tuổi. Ngân sách ~ $150/tuần. Không yến mạch (không thích, không phải kiêng gluten).
+// Gia đình: 2 người lớn (36t) + 1 bé 5 tuổi. Ngân sách tối đa $200/tuần. Không yến mạch (không thích, không phải kiêng gluten).
 
 window.APP_DATA = {
-  budget: 150,
+  budget: 200,
 
   shoppingSchedule: [
     { when: "Chủ nhật (lần lớn)", what: "Thịt, trứng, đậu hũ, rau củ cứng, sữa, bánh mì, trái cây", why: "Có thời gian sơ chế cho cả tuần" },
@@ -43,7 +43,7 @@ window.APP_DATA = {
       { id: "banh-mi", name: "Bánh mì nguyên cám", price: 4, trip: "cn" },
       { id: "pho-mai", name: "Phô mai lát", price: 4, trip: "cn" }
     ]},
-    { group: "Đồ khô (mua theo tháng — không tính vào $150)", monthly: true, items: [
+    { group: "Đồ khô (mua theo tháng — không tính vào ngân sách tuần)", monthly: true, items: [
       { id: "gao", name: "Gạo trắng 5kg + gạo lứt 1kg", price: 18, trip: "thang", note: "Nấu 70% trắng + 30% lứt" },
       { id: "mien", name: "Miến", price: 4, trip: "thang" },
       { id: "nuoc-cham", name: "Nước mắm, xì dầu, dầu hào, dầu mè", price: 12, trip: "thang", note: "Đợi nửa giá thì mua dự trữ" },
